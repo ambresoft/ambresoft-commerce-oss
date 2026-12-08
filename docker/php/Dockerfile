@@ -1,5 +1,5 @@
 # Debian 13 (trixie), the current stable release: far fewer open CVEs than bookworm.
-FROM dunglas/frankenphp:1.14.0-php8.5-trixie
+FROM dunglas/frankenphp:1.14.1-php8.5-trixie
 
 # install-php-extensions (bundled with FrankenPHP) builds core and PECL extensions.
 # Debian security updates first, then the tools Composer needs.
